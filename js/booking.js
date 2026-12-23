@@ -798,10 +798,6 @@ document.addEventListener(
 
         setMinimumTravelDate();
 
-        if (bookingForm) {
-            requireLogin();
-        }
-
         loadPackage();
     }
 );

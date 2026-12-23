@@ -2,12 +2,11 @@
   "name": "anand-travel-tours",
   "version": "1.0.0",
   "description": "Anand Travel Tours - Full Stack Travel and Tour Booking Platform",
-  "main": "api/index.js",
   "scripts": {
     "start": "node backend/server/server.js",
     "dev": "nodemon backend/server/server.js",
     "test": "node backend/server/test_runner.js",
-    "build": "node -e \"console.log('Static frontend and Express API are ready for deployment')\""
+    "build": "node scripts/build-static.js"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
