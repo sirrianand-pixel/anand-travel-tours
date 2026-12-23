@@ -46,7 +46,10 @@ const frontendPath = path.join(__dirname, "../../");
 // SERVE FRONTEND STATIC FILES
 // ==========================================================
 
-app.use(express.static(frontendPath));
+app.use("/css", express.static(path.join(frontendPath, "css")));
+app.use("/js", express.static(path.join(frontendPath, "js")));
+app.use("/images", express.static(path.join(frontendPath, "images")));
+app.use("/pages", express.static(path.join(frontendPath, "pages")));
 
 // ROOT PAGE
 app.get("/", (req, res) => {

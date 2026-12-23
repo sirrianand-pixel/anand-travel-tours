@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node backend/server/server.js",
     "dev": "nodemon backend/server/server.js",
-    "test": "node backend/server/test_runner.js"
+    "test": "node backend/server/test_runner.js",
+    "build": "node -e \"console.log('Static frontend and Express API are ready for deployment')\""
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
@@ -15,7 +16,7 @@
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.3",
     "mysql2": "^3.14.0",
-    "nodemailer": "^9.0.5",
+    "nodemailer": "^11.1.0",
     "razorpay": "^2.9.8"
   },
   "devDependencies": {
@@ -32,6 +33,6 @@
   "author": "Anand Travel Tours",
   "license": "ISC",
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.0.0"
   }
 }
